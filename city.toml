@@ -1,0 +1,8 @@
+[workspace]
+provider = "claude"
+
+[[rigs]]
+name = "ascii-art"
+[rigs.imports]
+[rigs.imports.setup]
+source = ".gc/system/packs/setup"
